@@ -1,10 +1,6 @@
 ﻿using English_Learning_Management_System.Screens;
 using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Linq;
 using System.Runtime.InteropServices;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace English_Learning_Management_System
@@ -22,7 +18,7 @@ namespace English_Learning_Management_System
         [STAThread]
         static void Main()
         {
-            SetProcessDPIAware();//This will always show applications forms at 100 scal = 96 DPI
+            SetProcessDPIAware();//This will always show application forms at 100 scal = 96 DPI
 
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
